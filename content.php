@@ -14,6 +14,10 @@ return [
     'licence'   => 'Licence No. 000000 (placeholder)',
     'abn'       => 'ABN 00 000 000 000 (placeholder)',
 
+    // Shows the yellow "Under construction" banner at the top of every page.
+    // true while this is a test or demo copy; set to false when the client goes live.
+    'under_construction' => true,
+
     // Where new quote requests are emailed. Leave empty to only save them in the database.
     'owner_email' => '',
 

@@ -16,6 +16,8 @@ quote form that saves to the site's own database.
 
 ## Notes
 
+- A yellow "Under construction" banner shows at the top while `under_construction` is `true` in
+  `content.php`. Set it to `false` when the client goes live.
 - `site-config.sample.php` makes `site add` create the database and a real config file
   one level above the web folder. Never commit the real config.
 - Test copies are set to "noindex" so Google ignores them. Switch `noindex` to `false`

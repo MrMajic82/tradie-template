@@ -25,6 +25,11 @@ a { color: inherit; }
 .bar nav a { text-decoration: none; color: #d6d9de; font-weight: 500; }
 .bar nav a:hover { color: #fff; }
 
+/* Under construction banner (switch in content.php: under_construction) */
+.construction { position: relative; background: #f5c518; color: #1f2328; text-align: center; font-size: .88rem; font-weight: 500; padding: 7px 16px 11px; line-height: 1.3; }
+.construction strong { text-transform: uppercase; letter-spacing: 1px; font-weight: 800; margin-right: 6px; }
+.construction::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: repeating-linear-gradient(-45deg, #1f2328 0 10px, #f5c518 10px 20px); }
+
 /* Buttons */
 .btn { display: inline-block; background: var(--orange); color: #fff; border: 0; border-radius: 6px; padding: 12px 22px; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
 .btn:hover { background: var(--orange-dark); }

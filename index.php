@@ -24,6 +24,9 @@ $phoneLink = preg_replace('/\D+/', '', $c['phone']);
 <body>
 
 <header class="top">
+  <?php if (!empty($c['under_construction'])): ?>
+  <div class="construction" role="status"><strong>Under construction</strong> <span>This is a demo site. Details and photos shown are placeholders.</span></div>
+  <?php endif; ?>
   <div class="wrap bar">
     <a class="logo" href="/"><span class="logo-mark"><?= e(strtoupper(substr($c["business"], 0, 1))) ?></span><?= e($c['business']) ?></a>
     <nav>
