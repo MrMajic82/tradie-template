@@ -147,10 +147,7 @@ $phoneLink = preg_replace('/\D+/', '', $c['phone']);
 <footer class="foot">
   <div class="wrap">
     <p>&copy; <?= date('Y') ?> <?= e($c['business']) ?> · <?= e($c['licence']) ?></p>
-    <p class="credit">
-      <a href="https://majicsites.online" target="_blank" rel="noopener">Custom site built by
-        <span class="m-hat">M<svg viewBox="0 0 24 18" aria-hidden="true"><path d="M12 0 L20 14 L4 14 Z" fill="#c9a227"/><rect x="1" y="13" width="22" height="3" rx="1.5" fill="#c9a227"/></svg></span>ajicSites</a>
-    </p>
+    <p class="credit"><?php require __DIR__ . '/credit.php'; ?></p>
   </div>
 </footer>
 

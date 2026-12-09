@@ -79,11 +79,15 @@ h3 { margin: 0 0 6px; font-size: 1.1rem; }
 
 /* Footer */
 .foot { background: var(--ink); color: #aab0b8; padding: 28px 0; font-size: .9rem; }
+.foot .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap; }
 .foot p { margin: 4px 0; }
-.credit a { text-decoration: none; color: #aab0b8; }
-.credit a:hover { color: #fff; }
-.m-hat { position: relative; display: inline-block; }
-.m-hat svg { position: absolute; left: 50%; top: -9px; width: 14px; height: 10px; transform: translateX(-50%) rotate(-8deg); }
+
+/* Majic Sites credit: same as holyorganic.com.au. Do not restyle per site. */
+.majic-credit{display:inline-flex;align-items:center;gap:7px;padding:4px 12px 4px 8px;border:1px solid rgba(217,167,46,.6);border-radius:999px;background:#FBF8F3;color:#3A4734!important;font:500 13px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:0;text-decoration:none!important;white-space:nowrap;vertical-align:middle}
+.majic-credit b{color:#2E6B1A;font-weight:700}
+.majic-credit__hat{flex:none;width:22px;height:21px;transition:transform .3s ease}
+.majic-credit:hover .majic-credit__hat{transform:rotate(-14deg)}
+.majic-credit:hover b{text-decoration:underline}
 
 @media (max-width: 760px) {
   .bar nav { display: none; }

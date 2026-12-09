@@ -1,7 +1,7 @@
 # REPO PATH: .htaccess   (server path: ~/sites/NAME/public/.htaccess)
 
 # Never serve these files to the web
-<FilesMatch "(^\.|config\.sample\.php$|\.md$|^(bootstrap|content)\.php$)">
+<FilesMatch "(^\.|config\.sample\.php$|\.md$|^(bootstrap|content|credit)\.php$)">
     Require all denied
 </FilesMatch>
 
